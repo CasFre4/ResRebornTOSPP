@@ -1,0 +1,49 @@
+# Privacy Policy
+
+**Last Updated: April 22, 2026**
+
+## Data We Collect
+
+We collect the following data when you use the extension:
+
+- **Prompts** — text prompts you submit through the extension
+- **Likes** — when you like a prompt
+- **Win submissions** — when you submit a win
+
+## Data We Do Not Collect
+
+Prompts and the API key are transmitted to our API to process your requests, but are not stored, logged, or retained on our servers.
+
+Private variables are never transmitted to our servers or any external service. They are stored and used entirely locally on your device, and are only applied after an API response has been returned.
+
+## Local Storage
+
+The majority of the extension's data is stored locally on your device. This includes private variables and settings. This data never leaves your machine.
+
+## API Key
+
+The API key you configure in the extension is used exclusively to communicate with our API. It is stored locally on your machine and is never collected or retained by us.
+
+## How We Use Your Data
+
+Collected data is used solely to provide and improve the functionality of the extension. We do not sell or share your data with third parties.
+
+## Data Retention
+
+Collected data including prompts, likes, and win submissions is retained indefinitely to provide and improve the service.
+
+## User Rights
+
+Data collected through this extension is anonymous and not linked to any personally identifiable information. As a result, we are unable to identify or isolate individual user data for deletion. Any personal data collection and associated rights requests are handled through our website, not this extension.
+
+## Children's Privacy
+
+This extension is not directed at children under the age of 13. We do not knowingly collect data from children.
+
+## Changes to This Policy
+
+We may update this Privacy Policy from time to time. Continued use of the extension after any changes constitutes acceptance of the updated policy.
+
+## Contact
+
+If you have any questions about this Privacy Policy, please contact us through our website.
